@@ -1,2 +1,2 @@
-This version of Homesickness was submitted for the Harvest game jam organized by Hack Club.
+This version of Homesickness was submitted for the Hack Club Harvest game jam.
 See game here: https://sudigs-panks.itch.io/homesickness-v2
